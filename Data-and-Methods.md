@@ -25,3 +25,11 @@ These scripts support the author's Oracle-based production workflow. They are no
 
 For a book or translation update, regenerate the relevant Oracle exports, place them in the expected repository locations, rebuild dependent pages and data, and review the resulting files before committing. The detailed production runbook is maintained in `revised-procedures-pipeline.MD` in the source repository; it includes local workstation steps and is intended for the project maintainer rather than general site visitors.
 
+
+## Asking for exploratory analysis
+
+You can ask an assistant to look for patterns in the repository data, not just to explain existing pages. Give it a scope and a question, for example:
+
+> Scan the Psalms chapter data for pitches that occur in only one chapter or verse, and for complete phrase contours with one or two distinct notes. Report the note sequence, Hebrew reference, English line, count within Psalms, count across the corpus, and links to the relevant contour or occurrence page. Check the source JSON and distinguish the measured pattern from any interpretation. Do not edit the scores.
+
+Other useful searches include motifs that are unusually common in one book, rare shapes that recur in different books, and short contours attached to memorable lines. The assistant can count and compare the exported data; musical or textual significance still needs human review.
