@@ -7,7 +7,7 @@ The site is designed for browsing; you do not need to install software to use th
 - **Looking up a Hebrew word or root:** Start at the [Word Matrix](https://stenagmois-byte.github.io/SimHebrew-Concordance/matrix.html), then open a letter-pair page.
 - **Following a biblical book:** Open the [Hebrew Bible volume directory](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/index.html) and choose a book and chapter.
 - **Studying cantillation ornaments:** Use [Ornaments by Pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance/ornament_usage_by_pitch.html), then follow the chapter links to see examples in context.
-- **Looking for a repeated musical figure:** Search the [Motif Concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html).
+- **Looking for a repeated musical figure:** Search the [Motif Concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html?motif=E4%20G%234%20B4%20A4&book=GENESIS).
 - **Comparing complete phrase shapes:** Use the [Reconciliation Matrix](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_matrix.html). Select a linked shape to see its occurrences and English context.
 
 ## Reading the concordance
