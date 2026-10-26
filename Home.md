@@ -8,7 +8,7 @@ The online tools are generated from a research database and are intended for rea
 
 How does one begin to search the Bible? Typically by book or chapter and verse. This site approaches the volumes of the canonical Hebrew text by its music. To get there by book and chapter, [Browse scores and chapter contours by biblical book](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/index.html). Select the book and select the contour page from the index of chapters. If you have a music program, select the XML or MSCZ to download into the music program.
 
-You can also approach the contour pages by links in the word concordance. What word are you looking for? Search to see if it is in glossary [here](https://stenagmois-byte.github.io/SimHebrew-Concordance/glossary.html).
+You can also approach the contour pages by links in the word concordance. What word are you looking for? Search to see if it is in glossary [here](https://stenagmois-byte.github.io/SimHebrew-Concordance/glossary.html). If you don't find the word, try browsing by domain to see if you find a substitute. You can also search by Hebrew root using the Latin alphabet. If you're not sure of the root, look at [Finding the Root](https://stenagmois-byte.github.io/SimHebrew-Concordance/roots.html). For preliminary help with sounding out the letters, see the [Introduction to SimHebrew](https://stenagmois-byte.github.io/SimHebrew-Concordance/Pronunciation.html).
 
 If you want to see the relationship between te'amim below the text and the accents they govern above the text, begin with [Explore ornaments by reciting pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance/ornament_usage_by_pitch.html).
 
