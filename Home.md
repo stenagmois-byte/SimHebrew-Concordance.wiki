@@ -1,0 +1,30 @@
+@ -0,0 +1,28 @@
+# SimHebrew Concordance and The Music of the Bible
+
+Welcome to the project Wiki. This site brings together a Hebrew Bible word concordance, a translation, and a musical study of the Masoretic cantillation accents (*te'amim*).
+
+The online tools are generated from a research database and are intended for reading, exploration, and musical study. The musical interpretation presented here follows the author's work with Suzanne Haïk-Vantoura's deciphering key; readers should treat it as the project's interpretive framework rather than a claim of scholarly consensus.
+
+## Start exploring
+
+- [Open the project website](https://stenagmois-byte.github.io/SimHebrew-Concordance/)
+- [Browse the word concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/matrix.html)
+- [Browse scores and chapter contours by biblical book](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/index.html)
+- [Explore ornaments by reciting pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance/ornament_usage_by_pitch.html)
+- [Search musical motifs](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html)
+- [Compare phrase shapes in the reconciliation matrix](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_matrix.html)
+
+## About the project
+
+The concordance and translation grew from Bob MacDonald's effort to learn Hebrew and to investigate the music embedded in the biblical text. The translation was developed from 2006 to 2025, with the musical research beginning in 2010. The project connects individual Hebrew words and roots with their occurrences, English glosses, cantillation, and musical contours.
+
+The repository also contains chapter scores in MuseScore and MusicXML formats, audio, JSON data, and Python tools used to build and analyze the site. See [Data and methods](Data-and-Methods) for an overview.
+
+## Wiki pages
+
+- [Getting started](Getting-Started)
+- [Using the concordance](Concordance)
+- [Music, ornaments, and contours](Music-and-Contours)
+- [Data and methods](Data-and-Methods)
+- [About, attribution, and license](About-and-Citation)
+
