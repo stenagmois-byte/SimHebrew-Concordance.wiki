@@ -10,7 +10,7 @@ The online tools are generated from a research database and are intended for rea
 - [Browse the word concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/matrix.html)
 - [Browse scores and chapter contours by biblical book](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/index.html)
 - [Explore ornaments by reciting pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance/ornament_usage_by_pitch.html)
-- [Search musical motifs](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html)
+- [Search musical motifs](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html?motif=E4%20G%234%20B4%20A4&book=GENESIS)
 - [Compare phrase shapes in the reconciliation matrix](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_matrix.html)
 
 ## About the project
