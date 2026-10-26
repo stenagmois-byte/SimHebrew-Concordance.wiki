@@ -12,7 +12,7 @@ The [Ornaments by Pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance
 
 ## Motif Concordance
 
-The [Motif Concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html) searches recurring note patterns across the corpus. It is intended for finding related musical sequences in different verses and books.
+The Motif Concordance searches recurring note patterns across the corpus. It is intended for finding related musical sequences in different verses and books.
 
 ### Example: trace a motif from a contour page
 
