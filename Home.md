@@ -1,4 +1,3 @@
-@ -0,0 +1,28 @@
 # SimHebrew Concordance and The Music of the Bible
 
 Welcome to the project Wiki. This site brings together a Hebrew Bible word concordance, a translation, and a musical study of the Masoretic cantillation accents (*te'amim*).
