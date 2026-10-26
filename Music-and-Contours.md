@@ -14,11 +14,31 @@ The [Ornaments by Pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance
 
 The [Motif Concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/motif_concordance.html) searches recurring note patterns across the corpus. It is intended for finding related musical sequences in different verses and books.
 
+### Example: trace a motif from a contour page
+
+1. Open [Psalms 136](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/The%20Psalms/PSALMS_136_matrix.html#PSALMS_136_024) and go to verse 24.
+2. The left-hand contour is **E4 F#4 A4**. Click that contour to select it; the **Search Motifs** button changes to show the selected sequence.
+3. Click the button to open the Motif Concordance with the notes filled in. The page starts filtered to Psalms; choose **All Books** to compare the sequence across the canon, or choose a book badge to narrow the results.
+
+This is a useful way to investigate the distinctive F#4 in this chapter. The source score assigns F#4 to four consecutive syllables in Psalm 136:24, which the contour view compresses to one F#4 step between E4 and A4. In the current chapter data, those four syllables are the only F#4 entries in Psalm 136. The three-note sequence itself is not globally rare: the motif index currently lists it 583 times across the corpus, including 359 Psalm occurrences. Those are motif-window counts, not counts of distinct verses.
+
+The motif search can also be entered manually, but starting from a contour page supplies the note sequence directly and avoids transcription mistakes. Its index searches windows of **3 to 5 notes**; it does not search complete one- or two-note shapes.
+
 ## Reconciliation Matrix
 
 The [Reconciliation Matrix](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_matrix.html) groups complete phrase shapes by structural context and compares prose with poetry. Sharps are ignored when grouping diatonic shapes. A linked shape opens a list of matching segments with book, verse, original contour, and English text.
 
 The displayed percentage is calculated separately for prose and poetry. Within each structural tier, the count for a shape is divided by the total phrase segments of that same text type and tier. The percentage filter can show shapes above a chosen threshold in either prose or a selected text type.
+
+### Example: find a one-note phrase
+
+Genesis 1:3 is a useful short-contour example. Its right-hand segment reduces to **[ E4 ]**, accompanying “And there was light.” The contour has repeated syllables on that pitch; the compact shape records the change in pitch, so the repeated E4s appear as a single note in the shape.
+
+The Motif Concordance will not find this one-note shape because it indexes only 3–5-note windows. Use the [Reconciliation Matrix](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_matrix.html) instead, then follow the **E4** link in the “Returning to the tonic” tier. Or open the [matching prose occurrences directly](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_occurrences.html?shape=E4&context=Returning%20to%20the%20tonic&mode=prose).
+
+## Looking for patterns not yet noticed
+
+The data can be explored for unusual pitches, very short contours, patterns concentrated in one book, or shapes that recur in unexpected contexts. A useful request names the scope (a book, chapter, or all 929 chapters) and the kind of surprise to look for. Ask for the Hebrew reference, the observed note sequence, counts within the book and across the corpus, and the source rows or page link. This keeps a measured observation separate from an interpretation of what the pattern means.
 
 ## Interpretation
 
