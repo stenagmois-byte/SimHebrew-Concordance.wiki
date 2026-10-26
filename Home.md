@@ -6,6 +6,14 @@ The online tools are generated from a research database and are intended for rea
 
 ## Start exploring
 
+How does one begin to search the Bible? Typically by book or chapter and verse. This site approaches the volumes of the canonical Hebrew text by its music. To get there by book and chapter, [Browse scores and chapter contours by biblical book](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/index.html). Select the book and select the contour page from the index of chapters. If you have a music program, select the XML or MSCZ to download into the music program.
+
+You can also approach the contour pages by links in the word concordance. What word are you looking for? Search to see if it is in glossary [here](https://stenagmois-byte.github.io/SimHebrew-Concordance/glossary.html).
+
+If you want to see the relationship between te'amim below the text and the accents they govern above the text, begin with [Explore ornaments by reciting pitch](https://stenagmois-byte.github.io/SimHebrew-Concordance/ornament_usage_by_pitch.html).
+
+If you are looking for specific sequences of Sublinear accents, learn the mapping from the the ornaments by reciting pitch, and enter the note sequence you want to explore as a [phrase shape](https://stenagmois-byte.github.io/SimHebrew-Concordance/reconciliation_matrix.html).
+
 - [Open the project website](https://stenagmois-byte.github.io/SimHebrew-Concordance/)
 - [Browse the word concordance](https://stenagmois-byte.github.io/SimHebrew-Concordance/matrix.html)
 - [Browse scores and chapter contours by biblical book](https://stenagmois-byte.github.io/SimHebrew-Concordance/musicscores/index.html)
