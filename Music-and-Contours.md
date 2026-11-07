@@ -43,3 +43,6 @@ The data can be explored for unusual pitches, very short contours, patterns conc
 ## Interpretation
 
 These tools expose patterns in the project's data; they do not settle the history or performance of ancient music. The author presents a musical interpretation for investigation, and users may compare it with other readings of the accents and text.
+
+## Issue
+Note on Mid-Verse Accents: In digitized Hebrew texts, Unicode character U+05BD is used for both Silluq (verse-ending tonic) and Meteg (phonetic stress). On mid-verse words containing U+05BD, our musical score and audio preserve the correct melodic contour (treating the mark as a Meteg accent), whereas automated trope counters on this site may register it as a Silluq. For further discussion, see the introduction in our published volumes. This anomalous count of ornaments by reciting note needs to be addressed at the syllable level. In the current Oracle database, this requires regeneration of the syllables to correct. (Last regeneration was July 2026.) A lighter online design is being considered. The music scores and contours sidestep this issue. The metegs are generally ignored.
