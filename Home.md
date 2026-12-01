@@ -27,6 +27,8 @@ The concordance and translation grew from Bob MacDonald's effort to learn Hebrew
 
 The repository also contains chapter scores in MuseScore and MusicXML formats, audio, JSON data, and Python tools used to build and analyze the site. See [Data and methods](Data-and-Methods) for an overview.
 
+You can explore all the author's translation decisions with this browse of [the words used](https://stenagmois-byte.github.io/nc_prototype.html#word-domain-explorer) by Semantic Domain, Subdomain, Book, and Hebrew word and root and English lemma. Also included is a filter for English glosses used with more than one Hebrew root (rarely in this translation).
+
 ## Wiki pages
 
 - [Getting started](Getting-Started)
