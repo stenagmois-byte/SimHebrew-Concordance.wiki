@@ -37,3 +37,4 @@ The repository also contains chapter scores in MuseScore and MusicXML formats, a
 - [Data and methods](Data-and-Methods)
 - [About, attribution, and license](About-and-Citation)
 - [A useful sequence with links and examples](How-to-explore)
+- [Open questions for research](Open Questions — the Music of the Te'amim)
