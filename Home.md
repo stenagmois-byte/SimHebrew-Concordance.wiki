@@ -36,4 +36,4 @@ The repository also contains chapter scores in MuseScore and MusicXML formats, a
 - [Music, ornaments, and contours](Music-and-Contours)
 - [Data and methods](Data-and-Methods)
 - [About, attribution, and license](About-and-Citation)
-
+- [How-to-explore](A useful sequence with links and examples)
