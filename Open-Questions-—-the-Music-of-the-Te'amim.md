@@ -56,7 +56,7 @@ openings; Psalm 18:20–25 with repeated words in phrases of the same shape
 and a unique central verse; acrostics each celebrating the preceding psalm;
 the last five psalms tied by their first verses. See *The Song in the
 Night* (Energion, 2016). How much cross-verse dependence is there, counted
-plainly?
+plainly? There are a host of other examples in all genres. 
 
 ### 6. What is the significance of the monotonic tonic returns?
 43 verses whole-Bible have a returning segment of E4 alone — 15 prose
@@ -108,7 +108,7 @@ approach to the subdominant, seeming to highlight verses where God's help
 is essential to human health and stability; a descending G–F–A figure,
 accidentals and gloss still open. Motifs must be tested against domains
 and held-out books, not made up in advance. Similar questions apply to other examples -- particularly the
-creation motif, e g# B A -- used in the first book only twice, Genesis and Esther, and mimicked in Job 1:1.
+creation motif, e g# B A -- used in the first verse of a book only twice, Genesis and Esther, and mimicked in Job 1:1.
 
 ### 14. What is the probability that this mapping is accidental?
 What is the probability of mapping a musical scale to a set of signs not
