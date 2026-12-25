@@ -12,7 +12,7 @@ The website is generated from a research database and its exports. This reposito
 
 ## Production scripts
 
-The repository includes Python scripts for building and maintaining parts of the site. For example:
+For the sake of efficiency, the repository does not include Python scripts for building and maintaining parts of the site. For example:
 
 - `mass_produce_and_log_matrices.py` regenerates chapter contour pages and related analytical outputs from the score data. It also calls `generate_reconciliation_matrix.py` at the end of a successful run.
 - `generate_reconciliation_matrix.py` builds the phrase-shape matrix and occurrence index.
