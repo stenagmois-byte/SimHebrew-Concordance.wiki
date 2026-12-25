@@ -34,6 +34,6 @@ Finally, [AI Analysis — Words and Music](https://stenagmois-byte.github.io/Sim
 
 ## 7. Not yet on the tour: gematria
 
-The [gematria page](https://stenagmois-byte.github.io/SimHebrew-Concordance/gematria_verse_twins.html) is a curiosity with a prime-number series at its heart. It may yet serve a detailed analysis of the Psalms of Ascent, following Mitchell's work. Explore it last, and lightly.
+The [gematria page](https://stenagmois-byte.github.io/SimHebrew-Concordance/gematria_verse_twins.html) is a curiosity with a prime-number series at its heart. It may yet serve a detailed analysis of the Psalms of Ascent, following Mitchell's work. Explore it last, and lightly. It is now part of the AI filter. 
 
 That is the whole walk: story, scores, contour, chapter, one psalm closely, traditional search, words and music together. Hear first. Then know.
